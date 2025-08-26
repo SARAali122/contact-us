@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة اتصل بنا</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        .card-container {
+            border-radius: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            background-color: #f8f9fa; 
+        }
+        .icon-circle {
+            background-color: #0d6efd; 
+            color: #fff;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5rem;
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+    <header class="d-flex justify-content-between align-items-center p-4">
+        <div class="d-flex align-items-center">
+            <h1 class="h3 fw-bold me-2">nicepage</h1>
+            <div class="d-flex align-items-center">
+                <img src="https://via.placeholder.com/40" alt="Logo" class="me-2 rounded-circle">
+                <span class="fs-5 fw-bold">Investment Consultancy</span>
+            </div>
+        </div>
+        <div class="d-flex align-items-center">
+            <nav class="d-flex gap-4 me-3">
+                <a class="nav-link text-dark fw-bold" href="#">Home</a>
+                <a class="nav-link text-dark fw-bold" href="#">Pages</a>
+                <a class="nav-link text-primary fw-bold" href="#">Contact Us</a>
+            </nav>
+            <i class="fas fa-search"></i>
+        </div>
+    </header>
+
+    <main class="container-fluid py-5">
+        <div class="row min-vh-100 align-items-center">
+            <div class="col-md-6 d-flex justify-content-center">
+                <h1 class="display-1 fw-bold">Contact Us</h1>
+            </div>
+            <div class="col-md-6 d-flex align-items-center justify-content-center">
+                <p class="fs-5 text-secondary w-75">
+                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat aute irure dolor
+                </p>
+            </div>
+        </div>
+        
+        <div class="row text-center justify-content-center mt-5">
+            <div class="col-md-4 mb-4">
+                <div class="p-4 card-container d-flex flex-column align-items-center">
+                    <div class="icon-circle mb-3"><i class="fas fa-phone-alt"></i></div>
+                    <h5 class="fw-bold mb-3">Call us</h5>
+                    <a href="#" class="text-decoration-none text-primary d-block">+1 (234) 567-8910</a>
+                    <a href="#" class="text-decoration-none text-primary d-block">+1 (555) 123-4678</a>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="p-4 card-container d-flex flex-column align-items-center">
+                    <div class="icon-circle mb-3"><i class="fas fa-envelope"></i></div>
+                    <h5 class="fw-bold mb-3">Email us</h5>
+                    <a href="#" class="text-decoration-none text-primary">hi@company.com</a>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="p-4 card-container d-flex flex-column align-items-center">
+                    <div class="icon-circle mb-3"><i class="fas fa-map-marker-alt"></i></div>
+                    <h5 class="fw-bold mb-3">Visit us</h5>
+                    <p class="text-muted text-center mb-0">14 E 12th St, New York, NY<br>10007, United States</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5">
+            <div class="col-md-6">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12093.551699908616!2d-74.00843257088265!3d40.71078739775017!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2598838d7f2bd%3A0x6b4f74614e59f2a7!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2seg!4v1709403565077!5m2!1sen!2seg" width="100%" height="600" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <div class="col-md-6 d-flex justify-content-center align-items-center">
+                <div class="w-75">
+                    <h2 class="fw-bold mb-2">Ready to Scale Your Startup Further?</h2>
+                    <p class="text-muted mb-4">Drop us a line and we'll get back to you soon!</p>
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label fw-bold">Name</label>
+                            <input type="text" class="form-control" id="name" placeholder="Enter your Name">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-bold">Email</label>
+                            <input type="email" class="form-control" id="email" placeholder="Enter a valid email address">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label fw-bold">Message</label>
+                            <textarea class="form-control" id="message" rows="4" placeholder="Enter your message"></textarea>
+                        </div>
+                        <div class="form-check mb-4">
+                            <input class="form-check-input" type="checkbox" id="terms">
+                            <label class="form-check-label" for="terms">I accept the <a href="#" class="text-decoration-none">Terms of Service</a></label>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 py-2">Submit your request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-black text-white py-5 mt-5">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <p class="fs-5 fw-bold mb-0">Investment Consultancy</p>
+                    <p class="text-muted w-75 my-3">We provide multiple solutions to help your business drive value, foster innovation, enhance performance</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">HELP</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">FAQs</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Services</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">GET IN TOUCH</h5>
+                    <ul class="list-unstyled">
+                        <li><p class="mb-0 text-white">14 E 12th St, New York, NY</p></li>
+                        <li><p class="mb-0 text-white">hi@company.com</p></li>
+                        <li><p class="mb-0 text-white">+1 (234) 567-8910</p></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="text-secondary my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6 d-flex gap-3 text-muted">
+                    <a href="#" class="text-muted text-decoration-none">Home</a>
+                    <a href="#" class="text-muted text-decoration-none">About</a>
+                </div>
+                <div class="col-md-6 text-md-end text-center mt-3 mt-md-0">
+                    <p class="mb-0 text-muted">Nicepage © 2025. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
